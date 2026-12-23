@@ -1,0 +1,6 @@
+{
+  "name": "Cloak & Dagger: Floor Run",
+  "description": "A top-down noir spy arcade shooter featuring escalating vault floors, a ticking bomb escape loop, elevator interludes, a hidden DYSON dead-drop cipher, and the secret Floor 0 Ion Core sub-basement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
